@@ -1,0 +1,36 @@
+h5 {
+    font-size: medium;
+}
+
+
+.modal-title {
+    font-size: 16px;
+    margin-left: 3px;
+}
+
+.selected_tracking {
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.tracking-badge {
+    font-weight: 300;
+    background-color: #ff663f !important;
+    min-width: 170px;
+    font-size: 11px !important;
+    text-align: left !important;
+}
+
+.selected-tracking-main {
+    max-height: 150px !important;
+    overflow-y: scroll !important;
+}
+
+.btn-close-white {
+    margin-left: 10px !important;
+    margin-right: 10px !important;
+}
+
+.btn-text{
+    font-size: 12px !important;
+}

@@ -1,0 +1,51 @@
+export const ledgerTableHeaders = [
+  {
+    name: "Action",
+    db_field: "id",
+    show: true,
+    section: [],
+    order: 2,
+  },
+  {
+    name: "Leger ID",
+    db_field: "ledger_id",
+    show: true,
+    section: [],
+    order: 3,
+  },
+  {
+    name: "Company",
+    db_field: "company",
+    show: true,
+    section: [],
+    order: 3,
+  },
+  {
+    name: "Total",
+    db_field: "total_amount",
+    show: true,
+    section: [],
+    order: 3,
+  },
+  {
+    name: "Received",
+    db_field: "received_amount",
+    show: true,
+    section: [],
+    order: 3,
+  },
+  {
+    name: "Balance",
+    db_field: "balance",
+    show: true,
+    section: [],
+    order: 3,
+  },
+  {
+    name: "Created At",
+    db_field: "created_at",
+    show: true,
+    section: [],
+    order: 3,
+  },
+];

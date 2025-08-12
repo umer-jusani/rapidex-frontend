@@ -1,0 +1,140 @@
+.clearButton {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  font-size: 1.2rem;
+  color: #999;
+  background: transparent;
+  border: none;
+  outline: none;
+}
+.clearButton:hover {
+  color: #000;
+}
+
+
+.inputContainer {
+  position: relative;
+  width: 100%;
+  margin-top: 20px;
+}
+
+.input {
+  width: 100%;
+  padding: 10px 11px;
+  font-size: 12px;
+  border: 1px solid #dadce0;
+  border-radius: 7px !important;
+  outline: none;
+  transition: border-color 0.2s ease-in-out;
+  background-color: transparent;
+}
+
+.input:focus {
+  border: 1px solid #ff6641;
+  padding: 10px 11px !important;
+  font-size: 12px !important;
+}
+
+/* .input-group:focus {
+  border: 1px solid #ff6641;
+} */
+
+.input::placeholder {
+  color: transparent;
+}
+
+.label {
+  text-transform: capitalize;
+  background-color: white;
+  position: absolute;
+  left: 12px;
+  top: 10px;
+  font-size: 14px !important;
+  color: #80868b;
+  pointer-events: none;
+  transition: transform 0.2s ease, font-size 0.2s ease, top 0.2s ease;
+}
+
+.input:focus + .label,
+.active {
+  top: 10px;
+  left: 12px;
+  font-size: 17px;
+  color: #ff6641;
+  transform: translateY(-100%);
+}
+
+.input:not(:placeholder-shown) + .label {
+  top: 10px;
+  font-size: 17px;
+  color: #ff6641;
+  transform: translateY(-100%);
+}
+
+.heading-h5 {
+  text-transform: capitalize;
+}
+
+.dropdown{
+  position: absolute;
+  z-index: 10000000;
+  margin-top: 40px;
+  background-color: white;
+  width: 100%;
+}
+.dropdownItem{
+  font-size: 12px;
+  padding: 12px;
+  cursor: pointer;
+  /* border:0.1px solid gray; */
+}
+
+.dropdownItem:hover{
+ background-color: #dcddde;
+}
+
+.errorText{
+  font-size: 10px;
+  color: #ff6641;
+  text-transform: capitalize;
+}
+
+
+.dropdown {
+  position: absolute;
+  width: 100%;
+  background-color: white;
+  z-index: 1000;
+}
+
+.dropdownItem {
+  padding: 0.5rem;
+  cursor: pointer;
+}
+
+.dropdownItem:hover,
+.focusedItem {
+  background-color: #f0f0f0;
+}
+
+.clearButton {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+}
+
+.error {
+  border-color: red;
+}
+
+.errorText {
+  color: red;
+  font-size: 0.75rem;
+  margin-top: 0.25rem;
+  display: block;
+}

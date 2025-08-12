@@ -1,0 +1,52 @@
+.bg-purple {
+  background-color: #3a015c;
+}
+
+.card {
+  border-radius: 20px !important;
+}
+
+.btn-primary {
+  background-color: #ff5733 !important;
+  border: none !important;
+  color: white !important;
+  padding: 8px 16px !important;
+  border-radius: 6px !important;
+  font-weight: 500 !important;
+  transition: all 0.3s ease !important;
+  cursor: pointer !important;
+  font-size: 14px !important;
+}
+
+.btn-primary:hover {
+  background-color: #e84d2a !important;
+  transform: translateY(-1px) !important;
+  box-shadow: 0 4px 8px rgba(255, 87, 51, 0.3) !important;
+}
+
+.btn-primary:active {
+  transform: translateY(0) !important;
+  box-shadow: 0 2px 4px rgba(255, 87, 51, 0.3) !important;
+}
+
+.btn-primary:focus {
+  outline: none !important;
+  box-shadow: 0 0 0 3px rgba(255, 87, 51, 0.2) !important;
+}
+.form-control {
+  background-color: transparent;
+  border-radius: 0;
+  border-color: transparent;
+  border-bottom: 2px solid #ccc;
+  transition: border-color 0.3s ease;
+}
+
+.form-control:focus {
+  outline: none;
+  box-shadow: none;
+  border-color: #ff6f61;
+}
+.btn-danger {
+  background-color: #ff6f61;
+  border: none;
+}

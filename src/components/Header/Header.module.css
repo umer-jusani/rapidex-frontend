@@ -1,0 +1,60 @@
+src/components/Header.module.css
+.header {
+  background-color: #320B3D;
+  padding: 1rem;
+  align-items: center;
+  color: white;
+  width: 100% !important;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+}
+
+.sectionLogo {
+  padding-left: 15px;
+  align-items: center;
+}
+
+.navList {
+  list-style: none;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin: 0;
+  padding: 14px 30px;
+}
+
+.sectionNav {
+  width: 100%;
+}
+
+.navItem {
+  margin: 0;
+}
+
+.btn {
+  background-color: #FF663F;
+  padding: 20px;
+  color: white;
+  border-radius: 20px;
+}
+
+.navLink {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.navLink:hover {
+  text-decoration: underline;
+}
+
+.offcanvas-title {
+  margin-top: 900px !important;
+}
+
+.offcanvas-header-main {
+  margin-top: 700px !important;
+}

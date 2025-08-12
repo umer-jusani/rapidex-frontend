@@ -1,0 +1,44 @@
+/* Toast Styles */
+.toast-container {
+  z-index: 9999 !important;
+}
+
+/* Ensure toasts are above all other elements */
+[data-testid="toast"] {
+  z-index: 9999 !important;
+}
+
+/* Custom toast styles */
+.custom-toast {
+  border-radius: 8px !important;
+  padding: 12px 16px !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15) !important;
+}
+
+/* Success toast */
+.custom-toast.success {
+  background: #dcfce7 !important;
+  color: #166534 !important;
+  border-left: 4px solid #166534 !important;
+}
+
+/* Error toast */
+.custom-toast.error {
+  background: #fecaca !important;
+  color: #991b1b !important;
+  border-left: 4px solid #991b1b !important;
+}
+
+/* Warning toast */
+.custom-toast.warning {
+  background: #fef3c7 !important;
+  color: #92400e !important;
+  border-left: 4px solid #92400e !important;
+}
+
+/* Info toast */
+.custom-toast.info {
+  background: #dbeafe !important;
+  color: #1e40af !important;
+  border-left: 4px solid #1e40af !important;
+} 

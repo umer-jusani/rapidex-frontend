@@ -1,0 +1,116 @@
+.parcel-image {
+  max-height: 200px;
+  width: auto;
+}
+
+.modal-body{
+    border:none !important;
+}
+.yes-btn{
+    height: 30px !important;
+    width: 60px !important;
+    border-radius: 10px !important;
+    color: white !important;
+    background-color: #ff6641 !important;
+    font-size: 12px !important;
+}
+
+.cancel-btn{
+    height: 30px !important;
+    width: 60px !important;
+    border-radius: 10px !important;
+    color: #ff6641 !important;
+    font-size: 12px !important;
+}
+
+.trash-image {
+    max-height:150px;
+    width: auto;
+  }
+
+.modal-footer button {
+  background-color: #dae0e5;
+  height: 50px;
+  width: 50px;
+  border-radius: 400px;
+  margin: 0 5px; /* Adds space between buttons */
+  font-size: 14px; /* Adjusts text size */
+  font-weight: 400; /* Makes the text bold */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px; /* Adds space between icon and text */
+  color: #ff6641;
+}
+
+.btn:hover {
+  background-color: #dae0e5;
+  color: #320b3d !important;
+}
+.font-icon {
+  font-size: 18px;
+}
+.modal-footer .btn-primary {
+  border: none;
+}
+
+.modal-footer .btn-success {
+  background-color: #28a745;
+  border: none;
+}
+
+.modal-footer .btn-secondary {
+  background-color: #6c757d;
+  border: none;
+}
+
+
+.error-heading{
+    font-size: 26px;
+    color: #ff6641;
+}
+
+.list-group-item{
+    font-size: 12px !important;
+    text-align: left;
+    color: rgb(237, 76, 76) !important;
+
+}
+
+.error-section{
+    text-align: left !important;
+    margin-top:20px !important;
+}
+
+
+
+
+
+
+.file-upload-heading{
+  font-size: 14px;
+}
+
+.file-upload-para{
+  font-size: 12px;
+}
+
+.btn-main {
+  padding-left: 50px !important;
+  padding-right: 50px !important;
+  height: 40px !important;
+  font-size: 13px !important;
+  min-width: fit-content !important;
+  color:  white !important;
+}
+.btn{
+  cursor: pointer !important;
+}
+.btn-primary{
+  background-color: #ff6641 !important;
+  opacity: 100 !important;
+}
+.btn-secondary{
+  background-color: #c1c1c1 !important;
+  color: black !important;
+}

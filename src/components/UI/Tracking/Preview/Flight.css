@@ -1,0 +1,173 @@
+body {
+    background-color: #f8f5ff;
+}
+
+.progress-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 50px;
+    position: relative;
+}
+.plane-icon{
+  transform: rotate(90deg);
+}
+
+.step {
+    position: relative;
+    width: 20px;
+    height: 20px;
+    /* background-color: #d1d1d1; */
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    color: #6c757d;
+    border: 2px solid #bfc5d2;
+    z-index: 2;
+    font-size: 0.4rem;
+}
+
+.step.active {
+    background-color: #6f2dbd;
+    box-shadow: 0 0 10px 5px rgba(112, 45, 189, 0.594);
+    color: white;
+    border: none;
+}
+
+.step.completed {
+    background-color: white;
+    color: #6c757d;
+    border: 2px solid #bfc5d2;
+}
+
+.progress-line {
+    flex: 1;
+    height: 2px;
+    background-color: #d1d1d1;
+    position: relative;
+    margin: 0 10px;
+}
+
+.progress-line.completed {
+    background: repeating-linear-gradient(90deg, purple, purple 5px, transparent 5px, transparent 10px);
+    height: 3px;
+}
+
+.step-label {
+    position: absolute;
+    top: 50px;
+    width: fit-content;
+    white-space: nowrap;
+    background: white;
+    border: 1px solid #ff5400;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-weight: 500 !important;
+    color: black;
+    font-size: 12px;
+}
+.rotate-airplane {
+  transform: rotate(90deg);
+}
+.step.eye {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid #bfc5d2;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: white;
+    color: #6c757d;
+    font-size: 0.7rem;
+}
+
+.main-steps{
+  max-width: 55%;
+  margin-top: -35px;
+}
+
+.circle {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  font-size: 18px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.flight-status-inner{
+  margin-top: 14px;
+}
+.bi-check{
+  position: absolute;
+  margin-left:55px;
+}
+.country-name{
+  font-weight: 400 !important;
+  font-size: medium;
+}
+.status-box {
+  /* display: flex;
+  align-items: center;
+  justify-content: center; */
+  margin: 10px;
+  text-align: center;
+  padding: 10px;
+  font-size: 16px !important;
+  background-color: #9ba9bb;
+  color: white;
+  border: 2px solid #ddd;
+  border-radius: 10px;
+  width: 180px;
+  height: 100px;
+}
+
+.status-box p {
+  margin: 0;
+  font-size: 14px;
+}
+
+.passed{
+  background-color: #ff663f;
+}
+/* .status-box.accepted {
+    background-color: #ff663f;
+  }
+
+
+
+  
+  .status-box.departed {
+    background-color: #ff663f;
+  }
+  
+  .status-box.arrived {
+    background-color: #ff663f;
+  }
+  
+  .status-box.delivered {
+    background-color: #ff663f;
+  } */
+  
+.timeline {
+  text-align: center;
+  font-size: 14px;
+  color: #888;
+  margin-top: 10px;
+}
+
+
+
+.flight-time {
+  font-size: 12px;
+}
+
+.flight-icons {
+  font-size: 16px !important;
+  float: right;
+}

@@ -1,0 +1,63 @@
+export const receiverTableHeaders = [
+  {
+    name: "Company Name",
+    db_field: "receiver.company_name",
+    show: true,
+    order: 3,
+    section: ["receiver"],
+  },
+  {
+    name: "Consignee",
+    db_field: "receiver.name",
+    show: true,
+    order: 4,
+    section: ["basic", "receiver"],
+    filter: {
+      key: "consignee",
+      isFilter: true,
+      filterNodeName: "input",
+    },
+  },
+  {
+    name: "Phone",
+    db_field: "receiver.phone",
+    show: true,
+    order: 6,
+    section: ["receiver"],
+  },
+  {
+    name: "Address",
+    db_field: "receiver.address",
+    show: true,
+    order: 7,
+    section: ["receiver"],
+  },
+  {
+    name: "City",
+    db_field: "receiver.city",
+    show: true,
+    order: 8,
+    section: ["receiver"],
+  },
+  {
+    name: "Country",
+    db_field: "receiver.receiver_country.name",
+    show: true,
+    order: 9,
+    section: ["receiver"],
+  },
+  {
+    name: "Email",
+    db_field: "receiver.email",
+    show: true,
+    order: 10,
+    section: ["receiver"],
+  },
+  {
+    name: "Zip/Postal Code",
+    db_field: "receiver.zip_or_postal_code",
+    show: true,
+    order: 11,
+    section: ["receiver"],
+  },
+];

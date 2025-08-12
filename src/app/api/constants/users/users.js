@@ -1,0 +1,9 @@
+export const getUsersDropdown = "/api/users";
+export const getRoles = "/api/roles";
+export const getBranches = "/api/branches";
+export const usersConst = "/api/users";
+export const invoiceBulkUploadConst = "/api/invoice/upload";
+export const invoiceBulkConst = "/api/invoice/bulk";
+export const invoiceCloneConst = "/api/invoice/clone";
+export const invoiceManifestExportConst = "/api/invoices/export";
+export const getSingleUserConst = "/api/users";

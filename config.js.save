@@ -1,0 +1,4 @@
+const localBaseURL='http://127.0.0.1:8000';
+const LiveBaseURL='https://portal-backend.rapidexpress.pk';
+
+export const baseURLLiveBaseURL;

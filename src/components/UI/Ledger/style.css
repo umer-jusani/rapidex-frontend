@@ -1,0 +1,47 @@
+/* === Ledger Shipper Cards === */
+.card.ledger-card {
+  background-color: #fff;
+  border: 1px solid #f1f1f1;
+  border-radius: 10px;
+  transition: all 0.2s ease;
+  font-size: 0.85rem;
+  text-align: center;
+  cursor: pointer;
+  color: #333;
+  padding: 12px 8px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+.card.ledger-card:hover {
+  border-color: #d45215;
+  box-shadow: 0 2px 8px rgba(212, 82, 21, 0.1);
+  transform: translateY(-1px);
+}
+
+.card.ledger-card.selected {
+  background-color: #d45215 !important;
+  color: white !important;
+  border: none;
+}
+
+/* Buttons */
+.btn-outline-dark {
+  border-color: #d45215;
+  color: #d45215;
+}
+
+.btn-outline-dark:hover {
+  background-color: #d45215;
+  color: #fff;
+}
+
+input, select {
+  font-size: 0.85rem !important;
+  border-radius: 8px !important;
+}
+
+/* Remove black */
+.bg-dark {
+  background-color: #d45215 !important;
+  color: white !important;
+}

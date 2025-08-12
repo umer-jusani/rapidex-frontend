@@ -1,0 +1,103 @@
+export const trackingTableHeaders = [
+  
+  {
+    name: "Action",
+    db_field: "tracking_id",
+    show: true,
+    section: [],
+    order: 2,
+  },
+  {
+    name: "Select",
+    db_field: "tracking_id",
+    show: true,
+    section: [],
+    order: 2,
+  },
+  {
+    name: "Tracking",
+    db_field: "tracking_id",
+    show: true,
+    section: [],
+    order: 3,
+  },
+  {
+    name: "Consignee Name",
+    db_field: "invoice.receiver.name",
+    show: true,
+    section: [],
+    order: 3,
+  },
+  {
+    name: "Shipper Reference",
+    db_field: "invoice.shipper_info.shipper_reference.name",
+    show: true,
+    section: [],
+    order: 3,
+  },
+  {
+    name: "Service",
+    db_field: "invoice.shipper_info.service.name",
+    show: true,
+    section: [],
+    order: 3,
+  },
+  {
+    name: "Flight Date",
+    db_field: "flight_date",
+    show: true,
+    section: [],
+    order: 3,
+  },
+  {
+    name: "Flight No",
+    db_field: "flight_number",
+    show: true,
+    section: [],
+    order: 3,
+  },
+  {  
+    name: "Date",
+    db_field: "date",
+    show: true,
+    section: [],
+    order: 3,
+  },
+  {
+    name: "Time",
+    db_field: "time",
+    show: true,
+    section: [],
+    order: 3,
+  },
+ 
+  {
+    name: "Destination",
+    db_field: "invoice.receiver.receiver_country.name",
+    show: true,
+    section: [],
+    order: 3,
+  },
+ 
+  {
+    name: "Country",
+    db_field: "countrys.name",
+    show: true,
+    section: [],
+    order: 3,
+  },
+  {
+    name: "City",
+    db_field: "city",
+    show: true,
+    section: [],
+    order: 3,
+  },
+  {
+    name: "Progress",
+    db_field: "progresses.name",
+    show: true,
+    section: [],
+    order: 3,
+  },
+];

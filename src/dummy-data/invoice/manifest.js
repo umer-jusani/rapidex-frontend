@@ -1,0 +1,172 @@
+export const manifestTableHeaders = [
+  {
+    name: "Select",
+    db_field: "tracking_id",
+    show: true,
+    section: ["manifest"],
+    order: 1,
+  },
+  {
+    name: "Tracking ID",
+    db_field: "tracking_id",
+    show: true,
+    order: 2,
+    section: ["manifest"],
+    filter: {
+      key: "trackingId",
+      isFilter: true,
+      filterNodeName: "input",
+    },
+  },
+  {
+    name: "Shipper Name",
+    db_field: "shipper.name",
+    show: true,
+    order: 3,
+    section: ["manifest"],
+  },
+  {
+    name: "Shipper Company",
+    db_field: "shipper.company_name",
+    show: true,
+    order: 4,
+    section: ["manifest"],
+  },
+  {
+    name: "Receiver Name",
+    db_field: "receiver.name",
+    show: true,
+    order: 5,
+    section: ["manifest"],
+  },
+  {
+    name: "Receiver Company",
+    db_field: "receiver.company_name",
+    show: true,
+    order: 6,
+    section: ["manifest"],
+  },
+  {
+    name: "Destination",
+    db_field: "receiver.receiver_country.name",
+    show: true,
+    order: 7,
+    section: ["manifest"],
+  },
+  {
+    name: "Pieces",
+    db_field: "shipper_info.pieces",
+    show: true,
+    order: 8,
+    section: ["manifest"],
+  },
+  {
+    name: "Weight",
+    db_field: "shipper_info.weight",
+    show: true,
+    order: 9,
+    section: ["manifest"],
+  },
+  {
+    name: "Carrier",
+    db_field: "shipper_info.invoice_carrier.name",
+    show: true,
+    order: 10,
+    section: ["manifest"],
+    filter: {
+      key: "carrier",
+      isFilter: true,
+      filterNodeName: "multi-select",
+      options: [],
+    },
+  },
+  {
+    name: "Package Type",
+    db_field: "shipper_info.invoice_package.name",
+    show: true,
+    order: 11,
+    section: ["manifest"],
+  },
+  {
+    name: "Shipment Type",
+    db_field: "shipper_info.invoice_shipmentinfo_type.name",
+    show: true,
+    order: 12,
+    section: ["manifest"],
+  },
+  {
+    name: "Pickup Date",
+    db_field: "shipper_info.pickup_date",
+    show: true,
+    order: 13,
+    section: ["manifest"],
+    filter: {
+      key: "pickupDate",
+      isFilter: true,
+      filterNodeName: "datepicker",
+    },
+  },
+  {
+    name: "Delivery Estimates",
+    db_field: "shipper_info.invoice_delivery_estimates.name",
+    show: true,
+    order: 14,
+    section: ["manifest"],
+  },
+  {
+    name: "Shipper Reference",
+    db_field: "shipper_info.shipper_reference.name",
+    show: true,
+    order: 15,
+    section: ["manifest"],
+    filter: {
+      key: "shipperRef",
+      isFilter: true,
+      filterNodeName: "input",
+    },
+  },
+  {
+    name: "Label Status",
+    db_field: "is_label_generated",
+    show: true,
+    section: ["manifest"],
+    order: 16,
+    filter: {
+      key: "labelStatus",
+      isFilter: true,
+      filterNodeName: "select",
+      options: [
+        { label: "Not Generated", value: "not_generated" },
+        { label: "Generated", value: "generated" }
+      ]
+    },
+  },
+  {
+    name: "Receive Info",
+    db_field: "is_receiver_detail_filled",
+    show: true,
+    filter: {
+      key: "recvInfo",
+      isFilter: true,
+      filterNodeName: "select",
+      options: [
+        { label: "Filled", value: "filled" },
+        { label: "Not Filled", value: "not_filled" }
+      ]
+    },
+    section: ["manifest"],
+    order: 17,
+  },
+  {
+    name: "Consignee",
+    db_field: "receiver.name",
+    show: true,
+    order: 18,
+    section: ["manifest"],
+    filter: {
+      key: "consignee",
+      isFilter: true,
+      filterNodeName: "input",
+    },
+  },
+];

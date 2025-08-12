@@ -1,0 +1,82 @@
+body {
+  overflow-x: hidden;
+}
+.sidebar {
+  background-color: #320b3d !important;
+  /* width: 190px !important;
+  height: 100% !important; */
+  height: 100%;
+  width: 160px;
+  position: fixed;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  background-color: #111;
+  overflow-x: hidden;
+  padding-top: 20px;
+}
+
+.main-logo {
+  width: fit-content;
+}
+
+.sidebar .nav-link {
+  color: #d1d1d1;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.sidebar .nav-link:hover {
+  background-color: #ff663f !important;
+  color: #fff;
+}
+
+.sidebar .nav-link.active {
+  background-color: #ff663f !important;
+  color: #fff;
+}
+.active {
+  background-color: #ff663f !important;
+}
+
+.nav-link {
+  font-size: small !important;
+}
+
+main {
+  margin-left: 245px; /* Same as the width of the sidenav */
+  padding: 0px 10px;
+  max-width: calc(100vw-160px);
+  overflow-x: hidden !important;
+}
+
+main {
+  padding-top: 50px;
+}
+
+/* For modern browsers */
+::-webkit-scrollbar {
+  width: 16px; /* Width of the scrollbar */
+  cursor: pointer;
+}
+
+::-webkit-scrollbar-track {
+  background: #f4f4f4; /* Track color */
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #ff6641; /* Thumb color */
+  border-radius: 10px; /* Round edges */
+  border: 3px solid #f4f4f4; /* Adds space around thumb */
+}
+
+.separate-navbar-section {
+  margin-top: 250px !important;
+}
+
+.last-navbar-section {
+  margin-bottom: 150px !important;
+}
+.text-dark {
+  color: black !important;
+  margin-left: 10px;
+}

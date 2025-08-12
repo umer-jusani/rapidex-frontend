@@ -1,0 +1,573 @@
+/* .custom-thead {
+  background-color: #320b3d !important;
+  color: white !important;
+} */
+.tab-button {
+  font-size: 13px;
+  border: 1px solid gainsboro;
+  margin: 5px;
+  /* background-color: rgb(255, 87, 51); */
+}
+
+.tab-button:hover {
+  background-color: rgb(255, 87, 51) !important;
+  border: 1px solid gainsboro !important;
+}
+
+.active-tab {
+  background-color: rgb(255, 87, 51) !important;
+}
+
+.data-table {
+  overflow-x: auto !important;
+  overflow-y: visible !important;
+  width: 100% !important;
+  /* border: 1px solid #e0e0e0 !important; */
+  border-radius: 8px !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1) !important;
+  max-width: 100% !important;
+}
+
+.data-table table {
+  table-layout: auto !important;
+  white-space: nowrap !important;
+}
+
+.data-table th,
+.data-table td {
+  min-width: var(--min-width, 175px) !important;
+  white-space: nowrap !important;
+  padding: 8px 12px !important;
+}
+
+.data-table th:first-child,
+.data-table td:first-child {
+  min-width: 80px !important; /* Smaller for checkbox/select columns */
+}
+
+.data-table .action-buttons {
+  min-width: 150px !important;
+}
+
+.table-container {
+  background: white !important;
+  border-radius: 8px !important;
+  overflow: visible !important;
+  width: 100% !important;
+}
+
+.custom-thead {
+  background-color: #f8f8f8 !important;
+  color: black !important;
+}
+
+.heading {
+  font-size: 1.1rem;
+  /* Adjust font size */
+  font-weight: 500 !important;
+  margin-bottom: 1rem;
+}
+
+/* th,
+td {
+  font-weight: 500 !important;
+  padding: 10px !important;
+  font-size: small !important;
+  min-width: 150px;
+} */
+
+th,
+td {
+  font-weight: 400 !important;
+  padding: 10px !important;
+  font-size: small !important;
+  white-space: nowrap !important;
+  text-align: center !important;
+  vertical-align: middle !important;
+  border: 1px solid #e0e0e0 !important;
+}
+
+td {
+  font-size: 12px !important;
+  color: rgb(129, 129, 129);
+}
+
+th {
+  white-space: nowrap;
+  text-align: center !important;
+  background-color: #f8f8f8 !important;
+  font-weight: 600 !important;
+  color: #333 !important;
+}
+
+a {
+  color: black !important;
+  text-decoration: none !important;
+}
+
+
+.badge {
+  font-size: 12px;
+  border-radius: 4px;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+
+/* Enhanced Dropdown Filter Styles */
+.filter-dropdown-toggle {
+  display: flex !important;
+  margin: 0 auto !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  background: transparent !important;
+  border-radius: 6px !important;
+  padding: 6px 12px !important;
+  font-size: 12px !important;
+  font-weight: 500 !important;
+  color: #333 !important;
+  transition: all 0.2s ease !important;
+  min-width: 120px !important;
+}
+
+.filter-dropdown-toggle:hover,
+.filter-dropdown-toggle:focus {
+  background-color: #f8f9fa !important;
+  color: rgb(255, 87, 51) !important;
+  box-shadow: 0 2px 4px rgba(255, 87, 51, 0.1) !important;
+}
+
+.filter-dropdown-toggle::after {
+  display: none !important;
+}
+
+.filter-dropdown-toggle .bi-funnel {
+  font-size: 10px !important;
+  opacity: 0.7 !important;
+  transition: opacity 0.2s ease !important;
+}
+
+.filter-dropdown-toggle:hover .bi-funnel {
+  opacity: 1 !important;
+}
+
+.filter-dropdown-menu {
+  padding: 12px !important;
+  border: 1px solid #e0e0e0 !important;
+  border-radius: 8px !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1) !important;
+  min-width: 280px !important;
+  background: white !important;
+}
+
+.filter-input-container {
+  position: relative !important;
+}
+
+.filter-input-wrapper {
+  position: relative !important;
+  display: flex !important;
+  align-items: center !important;
+  background: #f8f9fa !important;
+  border: 1px solid #e0e0e0 !important;
+  border-radius: 6px !important;
+  transition: all 0.2s ease !important;
+}
+
+.filter-input-wrapper:focus-within {
+  border-color: rgb(255, 87, 51) !important;
+  box-shadow: 0 0 0 2px rgba(255, 87, 51, 0.1) !important;
+  background: white !important;
+}
+
+.filter-search-icon {
+  position: absolute !important;
+  left: 12px !important;
+  color: #6c757d !important;
+  font-size: 14px !important;
+  z-index: 2 !important;
+  pointer-events: none !important;
+}
+
+.filter-input-field {
+  border: none !important;
+  background: transparent !important;
+  padding: 10px 40px 10px 35px !important;
+  font-size: 13px !important;
+  color: #333 !important;
+  width: 100% !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+.filter-input-field::placeholder {
+  color: #6c757d !important;
+  font-style: italic !important;
+}
+
+.filter-input-field:focus {
+  box-shadow: none !important;
+  background: transparent !important;
+}
+
+.filter-clear-btn {
+  position: absolute !important;
+  right: 8px !important;
+  background: none !important;
+  border: none !important;
+  color: #6c757d !important;
+  font-size: 14px !important;
+  padding: 4px !important;
+  border-radius: 50% !important;
+  cursor: pointer !important;
+  transition: all 0.2s ease !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 24px !important;
+  height: 24px !important;
+}
+
+.filter-clear-btn:hover {
+  background-color: #e9ecef !important;
+  color: #dc3545 !important;
+  transform: scale(1.1) !important;
+}
+
+.filter-clear-btn:active {
+  transform: scale(0.95) !important;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .filter-dropdown-menu {
+    min-width: 240px !important;
+  }
+
+  .filter-dropdown-toggle {
+    min-width: 100px !important;
+    padding: 4px 8px !important;
+    font-size: 11px !important;
+  }
+}
+
+/* Date Picker Filter Styles */
+.date-filter-menu {
+  min-width: 320px !important;
+  padding: 16px !important;
+}
+
+.date-filter-wrapper {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 12px !important;
+}
+
+.date-filter-section {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 6px !important;
+}
+
+.date-filter-label {
+  font-size: 12px !important;
+  font-weight: 500 !important;
+  color: #495057 !important;
+  margin: 0 !important;
+}
+
+.date-picker-input {
+  width: 100% !important;
+  padding: 8px 12px !important;
+  border: 1px solid #e0e0e0 !important;
+  border-radius: 6px !important;
+  font-size: 13px !important;
+  color: #333 !important;
+  background: white !important;
+  transition: all 0.2s ease !important;
+  outline: none !important;
+}
+
+.date-picker-input:focus {
+  border-color: rgb(255, 87, 51) !important;
+  box-shadow: 0 0 0 2px rgba(255, 87, 51, 0.1) !important;
+}
+
+.date-picker-input::placeholder {
+  color: #6c757d !important;
+  font-style: italic !important;
+}
+
+.date-filter-actions {
+  display: flex !important;
+  justify-content: center !important;
+  margin-top: 8px !important;
+  padding-top: 12px !important;
+  border-top: 1px solid #e9ecef !important;
+}
+
+.date-filter-clear-btn {
+  background: #f8f9fa !important;
+  border: 1px solid #e0e0e0 !important;
+  color: #6c757d !important;
+  font-size: 12px !important;
+  padding: 6px 12px !important;
+  border-radius: 6px !important;
+  cursor: pointer !important;
+  transition: all 0.2s ease !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 4px !important;
+}
+
+.date-filter-clear-btn:hover {
+  background: #e9ecef !important;
+  border-color: #dc3545 !important;
+  color: #dc3545 !important;
+  transform: translateY(-1px) !important;
+}
+
+.date-filter-clear-btn:active {
+  transform: translateY(0) !important;
+}
+
+/* Table body minimum height */
+.table-responsive-xl {
+  min-height: 50px !important;
+  width: 100% !important;
+  table-layout: auto !important;
+  border-collapse: collapse !important;
+}
+
+.table-responsive-xl tbody {
+  min-height: 25px !important;
+}
+
+.table-responsive-xl tbody tr:only-child td {
+  height: 80px !important;
+  vertical-align: middle !important;
+}
+
+/* Clear All Filters Button Styles */
+/* .clear-all-filters-btn {
+  background: linear-gradient(135deg, #ff5733 0%, #ff6f61 100%) !important;
+  border: none !important;
+  border-radius: 8px !important;
+  padding: 8px 16px !important;
+  font-size: 12px !important;
+  font-weight: 500 !important;
+  color: white !important;
+  box-shadow: 0 2px 8px rgba(255, 87, 51, 0.3) !important;
+  transition: all 0.3s ease !important;
+  display: flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+  min-width: 140px !important;
+  justify-content: center !important;
+  text-decoration: none !important;
+}
+
+.clear-all-filters-btn:hover {
+  background: linear-gradient(135deg, #ff6f61 0%, #ff5733 100%) !important;
+  transform: translateY(-2px) !important;
+  box-shadow: 0 4px 12px rgba(255, 87, 51, 0.4) !important;
+  color: white !important;
+  text-decoration: none !important;
+}
+
+.clear-all-filters-btn:active {
+  transform: translateY(0) !important;
+  box-shadow: 0 2px 6px rgba(255, 87, 51, 0.3) !important;
+  color: white !important;
+}
+
+.clear-all-filters-btn:focus {
+  box-shadow: 0 0 0 3px rgba(255, 87, 51, 0.2) !important;
+  outline: none !important;
+  color: white !important;
+} */
+
+.clear-all-filters-btn .bi {
+  font-size: 14px !important;
+  transition: transform 0.2s ease !important;
+}
+
+.clear-all-filters-btn:hover .bi {
+  transform: scale(1.1) !important;
+}
+
+/* Action buttons alignment */
+.action-buttons {
+  display: flex !important;
+  gap: 4px !important;
+  justify-content: center !important;
+  align-items: center !important;
+  flex-wrap: wrap !important;
+}
+
+.action-buttons .btn {
+  padding: 4px 8px !important;
+  font-size: 12px !important;
+  border-radius: 4px !important;
+  border: 1px solid #e0e0e0 !important;
+  background: #f8f9fa !important;
+  color: #333 !important;
+  transition: all 0.2s ease !important;
+}
+
+.action-buttons .btn:hover {
+  background: #e9ecef !important;
+  border-color: rgb(255, 87, 51) !important;
+  color: rgb(255, 87, 51) !important;
+}
+
+/* Checkbox alignment */
+input[type="checkbox"] {
+  margin: 0 !important;
+  vertical-align: middle !important;
+  cursor: pointer !important;
+}
+
+/* Dropdown menu items styling */
+.dropdown-item {
+  /* color: white !important; */
+  padding: 8px 16px !important;
+  font-size: 13px !important;
+  transition: all 0.2s ease !important;
+}
+
+.dropdown-item:hover,
+.dropdown-item:focus,
+.dropdown-item:active {
+  background-color: rgb(255, 87, 51) !important;
+  color: white !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+.dropdown-item:active {
+  background-color: rgb(255, 87, 51) !important;
+  color: white !important;
+}
+
+/* Responsive adjustments for clear all filters button */
+@media (max-width: 768px) {
+  .clear-all-filters-btn {
+    padding: 6px 12px !important;
+    font-size: 11px !important;
+    min-width: 120px !important;
+  }
+
+  .clear-all-filters-btn .bi {
+    font-size: 12px !important;
+  }
+}
+
+/* Carrier Multi-Select Specific Styles */
+.carrier-multi-select-menu {
+  min-width: 320px !important;
+  padding: 0 !important;
+  max-height: none !important;
+  overflow: visible !important;
+}
+
+.carrier-multi-select-menu .filter-input-container {
+  padding: 0 !important;
+  overflow: visible !important;
+}
+
+.carrier-multi-select .multi-select-control {
+  border: none !important;
+  box-shadow: none !important;
+  background: transparent !important;
+  padding: 8px 0 !important;
+}
+
+.carrier-multi-select .multi-select-dropdown-menu {
+  position: relative !important;
+  margin-top: 8px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1) !important;
+  max-height: 450px !important;
+}
+
+.carrier-multi-select .multi-select-control:hover,
+.carrier-multi-select .multi-select-control.open {
+  border: none !important;
+  box-shadow: none !important;
+}
+
+.carrier-multi-select .multi-select-dropdown-menu {
+  position: static !important;
+  box-shadow: none !important;
+  border: none !important;
+  margin-top: 0 !important;
+}
+
+/* Override dropdown toggle styles for carrier filter */
+.filter-dropdown-toggle:has(.carrier-multi-select) {
+  position: relative !important;
+}
+
+.filter-dropdown-toggle:has(.carrier-multi-select)::after {
+  display: none !important;
+}
+
+/* Badge styles for selected carriers in header */
+.filter-dropdown-toggle .selected-count-badge {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  background: rgb(255, 87, 51);
+  color: white;
+  border-radius: 50%;
+  width: 18px;
+  height: 18px;
+  font-size: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .carrier-multi-select-menu {
+    min-width: 280px !important;
+  }
+  
+  .carrier-multi-select .selected-item {
+    font-size: 10px;
+    max-width: 100px;
+  }
+}
+
+@media (max-width: 576px) {
+  .carrier-multi-select-menu {
+    min-width: 250px !important;
+  }
+}
+
+/* Carrier filter styling */
+.carrier-filter-container {
+  min-width: 250px;
+  padding: 10px;
+}
+
+.filter-header {
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.selected-count-badge {
+  background: #007bff;
+  color: white;
+  border-radius: 10px;
+  padding: 2px 6px;
+  font-size: 10px;
+  margin-left: 5px;
+}

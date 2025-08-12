@@ -1,0 +1,51 @@
+export const payrollTableHeaders = [
+  {
+    name: "Action",
+    db_field: "id",
+    show: true,
+    section: [],
+    order: 2,
+  },
+  {
+    name: "Select",
+    db_field: "id",
+    show: true,
+    section: [],
+    order: 2,
+  },
+  {
+    name: "Name",
+    db_field: "user.name",
+    show: true,
+    section: [],
+    order: 3,
+  },
+  {
+    name: "Basic Salary",
+    db_field: "basic_salary",
+    show: true,
+    section: [],
+    order: 3,
+  },
+  {
+    name: "Net Salary",
+    db_field: "net_salary",
+    show: true,
+    section: [],
+    order: 3,
+  },
+  {
+    name: "Status",
+    db_field: "status",
+    show: true,
+    section: [],
+    order: 3,
+  },
+  {
+    name: "Payment Date",
+    db_field: "payment_date",
+    show: true,
+    section: [],
+    order: 3,
+  },
+];
